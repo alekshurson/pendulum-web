@@ -9,7 +9,7 @@
     "helmet": "6.0.0",
     "passport": "^0.6.0",
     "passport-saml": "3.2.1",
-    "shell-quote": "1.7.3",
+    "shell-quote": "1.8.3",
     "umn-shib-nodejs": "UMN-EE4951W-Lamperski/umn-shib-nodejs#master"
   },
   "devDependencies": {
@@ -19,7 +19,7 @@
     "@types/express-fileupload": "1.4.1",
     "@types/node": "18.7.18",
     "@types/passport": "^1.0.11",
-    "@types/shell-quote": "1.7.1",
+    "@types/shell-quote": "1.7.5",
     "@typescript-eslint/eslint-plugin": "5.38.0",
     "@typescript-eslint/parser": "5.38.0",
     "eslint": "8.23.1",
