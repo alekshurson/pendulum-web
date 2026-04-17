@@ -7,7 +7,7 @@
     "express-fileupload": "1.4.0",
     "express-rate-limit": "6.6.0",
     "helmet": "6.0.0",
-    "passport": "^0.6.0",
+    "passport": "^0.7.0",
     "passport-saml": "3.2.1",
     "shell-quote": "1.7.3",
     "umn-shib-nodejs": "UMN-EE4951W-Lamperski/umn-shib-nodejs#master"
